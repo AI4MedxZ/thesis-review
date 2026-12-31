@@ -1,0 +1,84 @@
+name: Thesis Review checks
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: '1'
+
+jobs:
+  scope:
+    name: Classify changes
+    runs-on: ubuntu-latest
+    outputs:
+      kind: ${{ steps.scope.outputs.kind }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: scope
+        env:
+          BEFORE: ${{ github.event.before || github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: python3 tools/ci_scope.py
+
+  docs:
+    name: Documentation and media
+    needs: scope
+    if: needs.scope.outputs.kind == 'docs'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'Pillow>=10'
+      - run: python -m unittest discover -s tests -p test_documentation.py -v
+
+  checks:
+    name: Tests / ${{ matrix.os }} / Python ${{ matrix.python }}
+    needs: scope
+    if: needs.scope.outputs.kind != 'docs'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ['3.10', '3.12']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r tools/requirements-dev.txt
+      - run: python -m unittest discover -s tests
+
+  release:
+    name: Verify published release
+    needs: [scope, checks]
+    if: needs.scope.outputs.kind == 'release'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/package_release.py
+      - name: Compare release tag and downloadable ZIP with the build
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: python tools/verify_release.py

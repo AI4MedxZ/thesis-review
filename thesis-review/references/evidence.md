@@ -1,0 +1,22 @@
+# Thesis Review 1.0.0 · Evidence
+
+For Word, run inspect and check against the same immutable draft. Read evidence.md alongside report.md and coverage.md. It is generated from the manuscript, optional sample fingerprints and corresponding Word PDF independently of review.items. Look for report.json → analysis and visual.pagination. Independently confirm important issues before including them as review items. Do not equate heuristic signals, sample counts or matched fields with school requirements. A dash indicates missing evidence.
+
+## Inputs and outputs
+
+```bash
+"$P" "$T" learn --sample reference.docx --cache library -o exemplars.json
+"$P" "$T" inspect draft.docx --runs -o private.json
+"$P" "$T" check draft.docx --mode full --lang en --profile verified.json --samples exemplars.json --pdf word-export.pdf -o initial
+```
+
+Add --context for a scoped catalog. Multiple --sample files can go into one learn run. Pass --samples to check or project.py when using a separate school profile. Repeat with --review after reading the primary evidence. Use --no-page-images on check only for a paired Word PDF already reviewed visually, to omit page copies in a shared report. Do not use it to skip visual review. Use private folders for inspect JSON, images and reviews. Re-learn older fingerprints with version 4 before comparing them. The program does not save whole tables to the public report. Never package private material.
+
+## Interpretation
+
+1. **Heading numbering**. Inspect numbering.list, level and label reconstructed from document styles, paragraph overrides, numbering.xml and common restarts. Confirm unusual lists, linked templates, manually typed numbers, deep hierarchies, unnumbered sections, fields and revision-heavy documents against Word. Role corrections remain document-bound. The displayed paragraph text and edit offsets are preserved.
+2. **Contents**. Index checks cover recognized numbered headings and figure/table lists with Arabic page fields, text leaders and identifiable PDF page numbers. Compare cached values with the exported list and actual printed start independently. Resolve ambiguous, missing or rotated labels visually. Review any cache changes separately from export mismatches. Re-export after layout changes. Without a trusted pair no three-way result is available.
+3. **Figure placement**. Verify adjacent pages for picture/title and title/legend flags. The detector uses adjacent drawing paragraphs, PDF image order and common panel or note markers. Vector art, grouped objects, tables and floating figures can break these assumptions. Physical pages include the cover. Do not use paragraph numbers as page numbers.
+4. **Numbers**. Cross-check decimal estimates and percentages in summaries, result passages and captioned Word table cells by study. Table coordinates count XML rows and cells from one, including headers. Inspect actual headers for merged cells. Check every possible match for units, denominators, outcome, subgroup and time horizon. Some overall HR columns are additionally indexed by their relative change. Do not confuse a relative change with a percentage-point difference. Distinct sample sizes can be appropriate. Mixed P values rely on an explicit threshold in the relevant methods. Check multiplicity and original wording before suggesting edits. Reconcile unmatched numbers manually, including counts, formulas, intervals, rounding and comparisons spanning paragraphs. Use scoped quantities in scope.md for named concepts. PDF-only checks do not reconstruct Word tables.
+5. **Study alignment**. Read the matrix of explicit study IDs across questions, methods, results, discussion, summaries and contributions. Both study-first and section-first papers are supported. A shared discussion can explain an apparent gap. Check unlabeled studies and non-standard order by hand. Supply a verified arguments map in the review.
+6. **Exemplar patterns**. Compare same-language samples of comparable discipline and design. Hash deduplication excludes an exact self-match. Exclude alternate exports of the same thesis manually. Patterns locate transition, gap, synthesis, contributions, limitations, quantitative table references and summary blocks. Supporting papers show cue presence, not a normative paragraph count or an exact rhetorical match. Read original passages, record source paragraph IDs and adapt only the relevant technique. Keep examples separate from rules.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thesis Review 1.0.0"
+  short_description: "Review theses with Deep, Parallel or Committee mode"
+  default_prompt: "Use $thesis-review to review my thesis in Deep mode. Explain when Deep, Parallel or Committee would help."

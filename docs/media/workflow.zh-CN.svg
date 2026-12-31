@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="486" viewBox="0 0 960 486">
+<rect width="960" height="486" rx="20" fill="#f3f8f7"/>
+<g fill="none" stroke="#52837e" stroke-width="3">
+<path d="M480 77V104M480 170V245M165 245V209H795V245M165 301V335H795V301M480 301V364M480 416V432"/>
+</g><g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+<path d="M473 98h14l-7 10Z" fill="#52837e"/>
+<path d="M158 235h14l-7 10Z" fill="#52837e"/>
+<path d="M473 235h14l-7 10Z" fill="#52837e"/>
+<path d="M788 235h14l-7 10Z" fill="#52837e"/>
+<path d="M473 352h14l-7 10Z" fill="#52837e"/>
+<path d="M473 425h14l-7 10Z" fill="#52837e"/>
+<rect x="136" y="20" width="688" height="57" rx="12" fill="#102e39"/><text x="480" y="56" fill="white" font-weight="600" font-size="22">识别论文与学校规范，核实适用要求</text>
+<rect x="136" y="108" width="688" height="65" rx="12" fill="#00695f"/><text x="480" y="148" fill="white" font-weight="600" font-size="22">Deep（默认）  ·  Parallel  ·  Committee</text>
+<rect x="17" y="245" width="296" height="56" rx="12" fill="#c9eee6"/><text x="165" y="281" fill="#103e42" font-weight="600" font-size="21">格式与提交要求</text>
+<rect x="332" y="245" width="296" height="56" rx="12" fill="#c9eee6"/><text x="480" y="281" fill="#103e42" font-weight="600" font-size="21">写作与论证逻辑</text>
+<rect x="647" y="245" width="296" height="56" rx="12" fill="#c9eee6"/><text x="795" y="281" fill="#103e42" font-weight="600" font-size="21">数据与图表一致性</text>
+<rect x="136" y="362" width="688" height="54" rx="12" fill="#102e39"/><text x="480" y="397" fill="white" font-weight="600" font-size="22">按优先级列出问题、原文依据和修改建议</text>
+<text x="480" y="464" fill="#00695f" font-size="23" font-weight="bold">修改后对照报告复查</text></g></svg>

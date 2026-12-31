@@ -1,0 +1,7 @@
+{
+  "scope_change": {
+    "terms": ["本文所指", "限于", "仅适用于", "in this work", "restricted to", "applies only to"],
+    "zh": "比较首次界定的范围和结论中的范围。是否省略了会改变原意的限制？",
+    "en": "Compare the initial scope with the conclusion. Does dropping a restriction change the meaning?"
+  }
+}

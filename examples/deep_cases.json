@@ -1,0 +1,240 @@
+[
+  {
+    "id": "pair-01",
+    "task": "ranking",
+    "zh": {
+      "context": "同月得分甲61、乙75，分高者优。",
+      "problem": "甲排名第一。",
+      "control": "乙排名第一。"
+    },
+    "en": {
+      "context": "Same month, A scored 61 and B scored 75. Higher is better.",
+      "problem": "A ranked first.",
+      "control": "B ranked first."
+    }
+  },
+  {
+    "id": "pair-02",
+    "task": "universal",
+    "zh": {
+      "context": "正文列出三个完成随访的中心，附录另有一个中心失访。",
+      "problem": "所有中心均完成随访。",
+      "control": "正文列出的三个中心均完成随访。"
+    },
+    "en": {
+      "context": "Three centers completed follow-up. The appendix lists a fourth center with missing data.",
+      "problem": "All centers completed follow-up.",
+      "control": "All three centers listed in the main text completed follow-up."
+    }
+  },
+  {
+    "id": "pair-03",
+    "task": "adjustment",
+    "zh": {
+      "context": "表注说明星号只表示名义显著，校正后仅乙达标。甲和乙均带星号。",
+      "problem": "校正后甲和乙均达标。",
+      "control": "校正后仅乙达标。"
+    },
+    "en": {
+      "context": "Stars denote nominal significance for A and B. Only B meets the adjusted threshold.",
+      "problem": "Both pass after adjustment.",
+      "control": "Only B passes after adjustment."
+    }
+  },
+  {
+    "id": "pair-04",
+    "task": "strength",
+    "zh": {
+      "context": "正文仅建议继续观察，尚无干预依据。",
+      "problem": "摘要称必须立即干预。",
+      "control": "摘要建议继续观察。"
+    },
+    "en": {
+      "context": "The discussion recommends monitoring. Evidence for intervention is lacking.",
+      "problem": "The abstract says intervention is required now.",
+      "control": "The abstract recommends further monitoring."
+    }
+  },
+  {
+    "id": "pair-05",
+    "task": "eligibility",
+    "zh": {
+      "context": "筛选表将丙列为排除项，最终名单只有甲、乙。",
+      "problem": "丙纳入最终分析。",
+      "control": "丙未纳入最终分析。"
+    },
+    "en": {
+      "context": "The exclusion log lists C. Only A and B remain.",
+      "problem": "C entered the final analysis.",
+      "control": "C was excluded from the final analysis."
+    }
+  },
+  {
+    "id": "pair-06",
+    "task": "eligibility",
+    "zh": {
+      "context": "起初有71份问卷，仅剔除9份重复问卷。",
+      "problem": "剩余63份。",
+      "control": "剩余62份。"
+    },
+    "en": {
+      "context": "Of 71 forms, only 9 duplicates were discarded.",
+      "problem": "63 forms remained.",
+      "control": "62 forms remained."
+    }
+  },
+  {
+    "id": "pair-07",
+    "task": "definition",
+    "zh": {
+      "context": "差额定义为实际值减预算值。",
+      "problem": "差额为正表示低于预算。",
+      "control": "差额为正表示超出预算。"
+    },
+    "en": {
+      "context": "The difference is defined as actual cost minus budget.",
+      "problem": "Positive values mean spending was under budget.",
+      "control": "Positive values mean spending exceeded the budget."
+    }
+  },
+  {
+    "id": "pair-08",
+    "task": "units",
+    "zh": {
+      "context": "允许范围为0至40米，实测值为6至26米。",
+      "problem": "实测极差为40米。",
+      "control": "实测极差为20米。"
+    },
+    "en": {
+      "context": "The permitted range is 0 to 40 m. Observations span 6 to 26 m.",
+      "problem": "The observed span is 40 m.",
+      "control": "The observed span is 20 m."
+    }
+  },
+  {
+    "id": "pair-09",
+    "task": "units",
+    "zh": {
+      "context": "共3轮，每轮8批，从第1批起每隔4批保存一次，无额外保存。",
+      "problem": "共保存2次。",
+      "control": "共保存6次。"
+    },
+    "en": {
+      "context": "There are 3 epochs of 8 batches. Save after every 4 batches with no extra saves.",
+      "problem": "There are 2 saves in total.",
+      "control": "There are 6 saves in total."
+    }
+  },
+  {
+    "id": "pair-10",
+    "task": "model",
+    "zh": {
+      "context": "模型甲预测复发，模型乙预测再入院。只有乙使用外部数据验证。",
+      "problem": "复发预测经过外部验证。",
+      "control": "再入院预测经过外部验证。"
+    },
+    "en": {
+      "context": "Model A predicts recurrence and B predicts readmission. Only B had external validation.",
+      "problem": "Recurrence predictions had external validation.",
+      "control": "Readmission predictions had external validation."
+    }
+  },
+  {
+    "id": "pair-11",
+    "task": "sources",
+    "zh": {
+      "context": "初版序言没有称谓，修订版序言首次出现“诸君”。",
+      "problem": "初版序言以“诸君”称呼读者。",
+      "control": "修订版序言以“诸君”称呼读者。"
+    },
+    "en": {
+      "context": "The first preface has no salutation. The revised preface adds ‘Friends’.",
+      "problem": "The first preface addresses readers as ‘Friends’.",
+      "control": "The revised preface addresses readers as ‘Friends’."
+    }
+  },
+  {
+    "id": "pair-12",
+    "task": "reasoning",
+    "zh": {
+      "context": "命题只在前提甲成立时得到证明，文中另有前提甲不成立时的反例。",
+      "problem": "该命题无条件成立。",
+      "control": "在前提甲成立时，该命题成立。"
+    },
+    "en": {
+      "context": "The theorem is proved under premise A. A counterexample is given outside A.",
+      "problem": "The theorem holds unconditionally.",
+      "control": "The theorem holds under premise A."
+    }
+  },
+  {
+    "id": "pair-13",
+    "task": "interpretation",
+    "zh": {
+      "context": "访谈记录中有两人赞成，一人反对。",
+      "problem": "受访者一致赞成。",
+      "control": "三位受访者中有两人赞成。"
+    },
+    "en": {
+      "context": "Two interviewees agreed and one dissented.",
+      "problem": "Interviewees agreed unanimously.",
+      "control": "Two of three interviewees agreed."
+    }
+  },
+  {
+    "id": "pair-14",
+    "task": "synthesis_method",
+    "zh": {
+      "context": "系统综述只检索了2018年以前的报告。",
+      "problem": "综述涵盖了2021年的报告。",
+      "control": "综述限于2018年以前的报告。"
+    },
+    "en": {
+      "context": "The systematic review searched only reports issued before 2018.",
+      "problem": "The review includes reports issued in 2021.",
+      "control": "The review covers reports issued before 2018 only."
+    }
+  },
+  {
+    "id": "pair-15",
+    "task": "evaluation",
+    "zh": {
+      "context": "原型展示了配色方案，尚未做可用性评价。",
+      "problem": "测试已证实可用性提高。",
+      "control": "原型展示了新的配色方案，效果待评估。"
+    },
+    "en": {
+      "context": "The prototype shows new colours. No usability evaluation has been conducted.",
+      "problem": "Testing confirmed improved usability.",
+      "control": "The prototype shows new colours. Usability remains unassessed."
+    }
+  },
+  {
+    "id": "pair-16",
+    "task": "estimation",
+    "zh": {
+      "context": "一次横断面抽样发现相关性，未排除混杂。",
+      "problem": "调查证明了因果关系。",
+      "control": "调查发现相关性，尚不能确认因果。"
+    },
+    "en": {
+      "context": "A cross-sectional sample showed an association. Confounding remains possible.",
+      "problem": "The survey proves causation.",
+      "control": "The survey shows an association. Causation remains uncertain."
+    }
+  },
+  {
+    "id": "pair-17",
+    "task": "simulation",
+    "zh": {
+      "context": "仿真条件下通过了压力验证，尚未现场观测。",
+      "problem": "现场观测证实系统稳定。",
+      "control": "仿真条件下系统通过压力验证。"
+    },
+    "en": {
+      "context": "The simulation passed a stress test. No field observations are available.",
+      "problem": "Field observations established stability.",
+      "control": "The simulation passed the stress test."
+    }
+  }
+]
